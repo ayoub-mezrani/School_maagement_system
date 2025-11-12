@@ -1,0 +1,1 @@
+java -jar projet_ecole_primaire.jar
